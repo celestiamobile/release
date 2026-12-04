@@ -1,3 +1,11 @@
-1. Fix colors in image overlays and script textures
-2. Update IAU star names, including Sawyqed and Shugi-Enmesharra
-3. Refresh list layouts and improve search keyboard focus on iOS and iPadOS
+1. Fix image-overlay colors, cloud and object shadows, planetary rings, and orbit lines
+2. Correct southern declinations and angle rounding
+3. Run scripts concurrently, load multiple hook add-ons, and expand script networking and overlays
+4. Update star names and the December 2026 exoplanet catalog
+5. Update translations
+6. Refresh list layouts and improve search keyboard focus on iOS and iPadOS
+7. Improve guide and help navigation, toolbars, and sharing
+8. Choose how scripts run from Shortcuts
+9. Check add-on compatibility before installing or updating
+10. Allow scene gestures across the full interaction area on iOS and iPadOS
+11. Fix live window resizing and improve mouse dragging on macOS
