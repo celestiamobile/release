@@ -1,7 +1,7 @@
 1. Fix image-overlay colors, cloud and object shadows, planetary rings, and orbit lines
 2. Correct southern declinations and angle rounding
 3. Run scripts concurrently, load multiple hook add-ons, and expand script networking and overlays
-4. Update star names and the December 2026 exoplanet catalog
+4. Update star names, Neptune textures, and the December 2026 exoplanet catalog
 5. Update translations
 6. Improve guide and help navigation, toolbars, and sharing
 7. Choose how scripts run from Shortcuts
