@@ -1,10 +1,5 @@
-1. Fix image-overlay colors, cloud and object shadows, planetary rings, and orbit lines
-2. Correct southern declinations and angle rounding
-3. Run scripts concurrently, load multiple hook add-ons, and expand script networking and overlays
-4. Update star names, Neptune textures, and the December 2026 exoplanet catalog
-5. Update translations
-6. Refresh lists, theme colors, camera controls, and playback controls; improve accessibility
-7. Improve search keyboard handling and preserve selected objects across navigation
-8. Improve guide and help headers and sharing
-9. Check add-on compatibility before installing or updating
-10. Let system edge gestures take priority over scene dragging
+1. Fix shadows, rings, orbit lines, overlays, and coordinate displays
+2. Support concurrent scripts, multiple hooks, web requests, and scripted video overlays
+3. Update star names, Neptune textures, and the December exoplanet catalog; improve translations
+4. Refresh lists, search, camera controls, and playback controls
+5. Improve guide sharing and system gestures; check add-on compatibility before installation
