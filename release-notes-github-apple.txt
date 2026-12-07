@@ -1,6 +1,7 @@
 1. Fix shadows, rings, orbit lines, overlays, and coordinate displays
-2. Support concurrent scripts, multiple hooks, web requests, and scripted video overlays
+2. Expand scripting with concurrent scripts, multiple hooks, web requests, video, and touch APIs
 3. Update star names, Neptune textures, and the December exoplanet catalog; improve translations
-4. Refresh lists, search, and scene gestures on iOS and iPadOS
-5. Improve window resizing and mouse dragging on macOS
-6. Improve guide navigation and sharing; add Shortcuts run modes and add-on compatibility checks
+4. Allow a custom Home object in configuration files
+5. Refresh lists, search, and scene gestures on iOS and iPadOS
+6. Improve window resizing and mouse dragging on macOS
+7. Improve guide navigation and sharing; add Shortcuts run modes and add-on compatibility checks

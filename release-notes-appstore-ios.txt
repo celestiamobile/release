@@ -1,5 +1,6 @@
 1. Fix shadows, rings, orbit lines, overlays, and coordinate displays
-2. Support concurrent scripts, multiple hooks, web requests, and scripted video overlays
+2. Expand scripting with concurrent scripts, multiple hooks, web requests, video, and touch APIs
 3. Update star names, Neptune textures, and the December exoplanet catalog; improve translations
-4. Refresh lists and search; improve guide navigation, sharing, and scene gestures
-5. Add script run modes in Shortcuts and add-on compatibility checks before installation
+4. Allow a custom Home object in configuration files
+5. Refresh lists and search; improve guide navigation, sharing, and scene gestures
+6. Add script run modes in Shortcuts and add-on compatibility checks before installation
